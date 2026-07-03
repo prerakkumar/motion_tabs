@@ -1,0 +1,24 @@
+name: motion_tabs
+description: A premium animated Flutter tab bar with dynamic sizing, smooth indicator animations and auto-scrolling.
+version: 0.0.1
+
+homepage: https://github.com/yourusername/motion_tabs
+repository: https://github.com/yourusername/motion_tabs
+issue_tracker: https://github.com/yourusername/motion_tabs/issues
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+  flutter: ">=3.35.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  meta: ^1.16.0
+  collection: ^1.19.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
